@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "电阻器招投标商机查询"
+display_name_en: "Resistor Tender Opportunity Search"
+short_description: "电阻器招中标首页快查，核验类型结构、阻值容差、额定功率、温度系数与试验验收"
+description: "查询电阻器成品采购、选型替代、批量框架及配套中标线索，覆盖固定电阻器、可变电阻器与电位器、碳膜、金属膜、金属氧化膜、厚膜薄膜、线绕、水泥、铝壳、贴片片式、排阻网络、精密、采样分流、功率高压、熔断、热敏NTC/PTC、压敏光敏及标准电阻器。默认全国近30天第1页，按需核验类型与结构、阻值与容差、额定功率与电压、温度系数、封装安装、绝缘耐压、安全与环保认证、试验检验、交期批次、验收与价格口径；区分元件级采购、打样与替代验证、量产框架协议、电阻组件与负载箱、检测试验服务、维修改造及回收处置，不把电容器、电感器、电抗器、变压器、印制电路板、半导体器件、电子元器件全品类、电阻焊机与电阻炉、绝缘电阻或接地电阻测试仪、电热元件默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $resistor-tender-opportunity-query 查询电阻器招投标商机，默认全国近30天第1页，按需核验类型结构、阻值容差、额定功率、试验检验和交付验收。"
+examples_zh:
+- "查询江苏近30天电阻器招投标商机，先展示第1页，按固定电阻器、电位器、贴片电阻、精密电阻和功率电阻分类。"
+- "核验我提供的电阻器采购公告，整理类型与结构、阻值与容差、额定功率与电压、温度系数、封装安装、安全认证、试验检验、交期批次、验收和价格口径。"
+- "分析电阻器招中标情况，未指定时间时默认近6个月，区分元件级采购、打样与替代验证、量产框架协议、电阻组件与负载箱、检测试验服务，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find resistor tender opportunities in Jiangsu from the past 30 days, starting with page one and grouping fixed resistors, potentiometers, chip resistors, precision resistors, and power resistors."
+- "Check my resistor procurement notice for type and construction, resistance and tolerance, rated power and voltage, temperature coefficient, package, safety approvals, testing, delivery, batch traceability, acceptance, and price basis."
+- "Analyze resistor tenders and awards, defaulting to the past six calendar months when unspecified, separating component buys, samples and substitution trials, volume or framework agreements, resistor assemblies and load boxes, and testing services while disclosing sample and amount-comparability limits."
+interface:
+  display_name: "电阻器招投标商机查询"
+  short_description: "电阻器招中标首页快查，核验类型结构、阻值容差、额定功率、温度系数与试验验收"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $resistor-tender-opportunity-query 查询电阻器招投标商机，默认全国近30天第1页，按需核验类型结构、阻值容差、额定功率、试验检验和交付验收。"
